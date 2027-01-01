@@ -1,0 +1,21 @@
+:root {
+  --main: #800020;    /* burgundy */
+  --accent: #5c1a2b;  /* dark burgundy */
+  --bg: #b2ac88;      /* sage */
+  --card: #f4f3ea;    /* light sage cream */
+}
+body { font-family: "Segoe UI", sans-serif; background: var(--bg); margin: 0; color: #222; }
+nav { background: var(--main); padding: 16px; text-align: center; }
+nav a { display: inline-block; color: white; margin: 4px 10px; text-decoration: none; font-weight: bold; }
+main { max-width: 500px; margin: 30px auto; padding: 24px; background: var(--card); border-radius: 16px; box-shadow: 0 4px 16px #0003; text-align: center; }
+h1 { color: var(--main); }
+main a { color: var(--main); font-weight: bold; }
+input, textarea, button { display: block; box-sizing: border-box; width: 100%; padding: 12px; margin-bottom: 10px; font: inherit; border: 1px solid #b2ac88; border-radius: 20px; }
+button { background: var(--main); color: white; border: 0; cursor: pointer; }
+button:hover, main a.btn:hover { background: var(--accent); }
+main a.btn { display: block; background: var(--main); color: white; padding: 12px; border-radius: 20px; text-decoration: none; }
+.highlights { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 18px; }
+.highlights span { background: #e3e0cc; padding: 6px 12px; border-radius: 20px; font-size: 14px; }
+footer { text-align: center; font-size: 13px; padding: 10px; }
+.post { background: white; border-left: 6px solid var(--main); padding: 12px; border-radius: 10px; margin-bottom: 10px; text-align: left; overflow-wrap: anywhere; }
+.post button { display: inline; width: auto; padding: 6px 14px; margin-right: 6px; }

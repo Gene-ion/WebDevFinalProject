@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - GeneSpace</title>
+  <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+  <nav><a href="/">Home</a><a href="/pages/feed.html">Feed</a><a href="/pages/profile.html">Profile</a><a href="/pages/about.html">About</a><a href="/pages/login.html">Login</a></nav>
+  <main>
+<h1>Log in</h1>
+<form id="loginForm">
+  <input id="username" placeholder="Username" minlength="3" maxlength="20" required>
+  <input id="password" type="password" placeholder="Password (6+ characters)" minlength="6" required>
+  <button>Log in</button>
+</form>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.7.7/dist/axios.min.js"></script>
+  <script src="/src/js/main.js"></script>
+</body>
+</html>

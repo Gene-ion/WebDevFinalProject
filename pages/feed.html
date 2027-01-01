@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feed - GeneSpace</title>
+  <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+  <nav><a href="/">Home</a><a href="/pages/feed.html">Feed</a><a href="/pages/profile.html">Profile</a><a href="/pages/about.html">About</a><a href="/pages/login.html">Login</a></nav>
+  <main>
+<h1>Feed</h1>
+<form id="postForm">
+  <textarea id="content" maxlength="280" placeholder="What is on your mind?" required></textarea>
+  <button>Post</button>
+</form>
+<div id="feed"></div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.7.7/dist/axios.min.js"></script>
+  <script src="/src/js/main.js"></script>
+</body>
+</html>
